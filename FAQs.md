@@ -1,3 +1,10 @@
+### Totality give a java.net.BindException: Permission denied (Bind failed) error when I call start()
+By default Totality uses port 80 for web server. This allows your users not to specify a port when connecting to the server. However any port under 1024 needs administrative permission in order to be bound. It is recommended to use port 8080 for development (this will not require administrative permission to run), then to switch to port 80 for deployment.
+Please note using any other port than 80 will change the url for connection to the server. You must specify the port when connecting as shown below.
+```
+http://192.168.1.101:port
+```
+
 ### Why can't I connect to my Totality server?
 First, make sure Totality started properly. When the server starts, it should print this to the console:
 ```
@@ -8,9 +15,9 @@ First, make sure Totality started properly. When the server starts, it should pr
 ```
 If it didn't print this, it probably didn't start properly.
 
-Next, make sure you're connecting to the same ip address that was printed to the console. Also, **make sure you specify port 8080. It will not work if you leave the port blank.** So the ip you type into your phone browser should look something like this:
+Next, make sure you're connecting to the same ip address that was printed to the console. Also, **if you changed the port that the Totality web server uses, you must specify this when connecting. This is done by appending a ":port" to the end of the ip.** So the ip you type into your phone browser should look something like this:
 ```
-192.168.1.199:8080
+http://192.168.1.199:port
 ```
 
 If it's still not working, make sure your phone is connected to the same wifi network as the computer running Totality. Also, make sure that this network supports peer-to-peer connections.
