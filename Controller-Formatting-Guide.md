@@ -48,12 +48,13 @@ A text element simply displays a string of text on the controller. The user cann
 
 ### TextInput
 A text input element creates a text box where the user can type input.
+
 The text input element cannot detect when a user is done typing. We recommend adding a button for the user to press when they are done.
 
 ## Placement and spacing
 Each controller element has four properties that define how it is placed:
 - x: the horizontal center of the element
-- y: the vertical center position of the element
+- y: the vertical center of the element
 - width: the width of the element
 - height: the height of the element
 Each of these properties should be a float value between 0 and 1. The values are relative to the size of the screen.
