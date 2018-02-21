@@ -52,14 +52,15 @@ The text input element cannot detect when a user is done typing. We recommend ad
 
 ## Placement and spacing
 Each controller element has four properties that define how it is placed:
-- x: the horizontal position of the element (measured from the center)
-- y: the vertical position of the element (measured from the center)
+- x: the horizontal center of the element
+- y: the vertical center position of the element
 - width: the width of the element
 - height: the height of the element
 Each of these properties should be a float value between 0 and 1. The values are relative to the size of the screen.
 
 For example: 
 To center an object on the controller, set x to 0.5 and y to 0.5
+
 To make an element take up 1/3 of the vertical height of the screen, set y to 0.66
 
 Note: Joysticks must be square to function properly. If you create a joystick that is not square, Totality will automatically make it square.
