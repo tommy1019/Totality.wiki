@@ -1,6 +1,6 @@
 ## Contents:
 - How do controllers work?
-- Controller Elements
+- Creating Controller Elements
   - Button
   - Joystick
   - Directional Pad
@@ -37,7 +37,7 @@ controller.addControllerElement(button1);
 A joystick element simulates an analog joystick on the controller. The user can move the joystick with their finger or a mouse. The joysticks sends a message whenever its position is changed.
 
 ### Directional Pad
-Coming soon!
+A directional pad (DPad) is like a joystick, but it only tracks 8 discrete directions.
 
 ### Text
 A text element simply displays a string of text on the controller. The user cannot interact with a text element.
