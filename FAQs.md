@@ -1,5 +1,5 @@
-### Totality give a java.net.BindException: Permission denied (Bind failed) error when I call start()
-By default Totality uses port 80 for web server. This allows your users not to specify a port when connecting to the server. However any port under 1024 needs administrative permission in order to be bound. It is recommended to use port 8080 for development (this will not require administrative permission to run), then to switch to port 80 for deployment.
+### Totality gives a java.net.BindException: Permission denied (Bind failed) error when I call start()
+By default Totality uses port 80 for the web server. This allows users to not specify a port when connecting to the server. However, any port under 1024 needs administrative permission in order to be bound. It is recommended to use port 8080 for development (this will not require administrative permission to run), then to switch to port 80 for deployment.
 Please note using any other port than 80 will change the url for connection to the server. You must specify the port when connecting as shown below.
 ```
 http://192.168.1.101:port
@@ -11,7 +11,7 @@ First, make sure Totality started properly. When the server starts, it should pr
 [Totality server] Started web socket server.
 [Totality server] Started web server.
 [Totality server] Starting
-[Totality server] Local ip: 192.168.1.199
+[Totality server] Local ip: <your ip here>
 ```
 If it didn't print this, it probably didn't start properly.
 
