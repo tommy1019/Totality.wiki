@@ -3,7 +3,7 @@
 - Controller Elements
   - Button
   - Joystick
-  - Directional Pad (coming soon)
+  - Directional Pad
   - Text
   - TextInput
 - Placement and spacing
@@ -14,7 +14,7 @@ When using Totality, you must define what the controller will look like on the u
 
 ControllerElements include buttons, joysticks, input boxes, and anything that will be visible to the user. Each of these elements is described in detail below. You can add as many elements to your controller as you want.
 
-Each controller element has an ID associated with it (you can define this ID when you create the element). You should use a unique ID for each element, otherwise you won't be able to tell where the input data is coming from!
+Each controller element has an ID associated with it (you define this ID when you create the element). You should use a unique ID for each element, otherwise you won't be able to tell where the input data is coming from!
 ## Controller Elements
 
 ### Button
@@ -31,10 +31,6 @@ Button button1 = new Button("button1", 0, 0, 1.0f, 1.0f);
 
 // Finally, add the button to the controller
 controller.addControllerElement(button1);
-```
-Or if you prefer, you can use the following convenience method:
-```
-controller.addButton("button1", 0, 0, 1.0f, 1.0f); 
 ```
 
 ### Joystick
@@ -71,10 +67,10 @@ Totality requires you to define a default controller. This controller will autom
 
 To define the default controller, use this method:
 ```
-TotalityServer.instance.setDefaultController(yourControllerObject);
+Totality.instance.setDefaultController(myControllerObject);
 ```
 
 To send a new controller, you will need a GameController object and the UUID of the player you are sending it to. Once you have these, simply call this method:
 ```
-TotalityServer.instance.sendControllerToPlayer(playerUUID, gameController);
+Totality.instance.sendControllerToPlayer(playerUUID, gameController);
 ```
